@@ -32,16 +32,9 @@ Una aplicación de escritorio moderna e intuitiva construida en **Python** con *
 
 ---
 
-### 🚀 Descarga e Instalación
+### 🚀 Descarga última versión
 
-No necesitas tener Python instalado para usar la aplicación. Puedes descargar el ejecutable directamente desde los lanzamientos del repositorio:
-
-
-👉 [**Descargar Calculadora de Integrales v1.0.0**](https://github.com/1725110930-dev/Calculadora-de-Integrales/releases/latest)
-
-1. Ve a la sección de **Releases**.
-2. Descarga el ejecutable para tu sistema operativo (`calculadora_integrales.exe` o `calculadora_integrales`).
-3. Ejecuta el archivo y comienza a usarla.
+👉 [**Releases - Calculadora de Integrales v1.0.0**](https://github.com/1725110930-dev/Calculadora-de-Integrales/releases/latest)
 
 ---
 
