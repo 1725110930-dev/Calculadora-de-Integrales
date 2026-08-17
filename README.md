@@ -53,8 +53,8 @@ Si prefieres ejecutar el proyecto de manera local mediante código fuente:
 
 1. **Clonar el repositorio:**
 ```bash
-git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-cd TU_REPOSITORIO
+git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git](https://github.com/1725110930-dev/Calculadora-de-Integrales.git
+cd Calculadora-de-Integrales
 
 ```
 
