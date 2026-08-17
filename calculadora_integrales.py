@@ -14,8 +14,7 @@ from sympy.parsing.sympy_parser import (
     implicit_multiplication_application, 
     convert_xor
 )
-from latex2sympy2 import latex2sympy
-
+from latex2sympy2_extended import latex2sympy
 # --- Configurar tipografía científica estilo LaTeX (Computer Modern) ---
 plt.rcParams['mathtext.fontset'] = 'cm'
 plt.rcParams['font.family'] = 'STIXGeneral'
